@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <footer>
+        <p>Created by Tergel © 2025 The MongolZ Fan Website</p>
+    </footer>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The MongolZ — CS2 Team</title>
+
+    <!-- FULL CSS INCLUDED -->
+    <style>
+
+        /* ===== GLOBAL ===== */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #02040a;
+            color: #e6e6e6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* ===== COOL BACKGROUND FX ===== */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("https://i.imgur.com/U79zL2O.jpeg") center/cover no-repeat;
+            filter: blur(3px) brightness(0.4);
+            z-index: -2;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, #1a83ff22, transparent 70%);
+            z-index: -1;
+            animation: glow 6s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { opacity: 0.2; }
+            to { opacity: 0.5; }
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: rgba(0, 0, 0, 0.65);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #1a83ff;
+            box-shadow: 0 0 25px #1a83ff55;
+            backdrop-filter: blur(5px);
+        }
+
+        header h1 {
+            color: #1a83ff;
+            text-shadow: 0 0 15px #1a83ff, 0 0 30px #1a83ff33;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #ff3d3d;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover {
+            color: #1a83ff;
+            text-shadow: 0 0 10px #1a83ff;
+        }
+
+        /* ===== HERO ===== */
+        #hero {
+            padding: 120px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        #hero h2 {
+            font-size: 45px;
+            text-shadow: 0 0 20px #1a83ff;
+        }
+
+        #hero p {
+            font-size: 22px;
+            color: #ddd;
+        }
+
+        /* ===== SECTIONS ===== */
+        section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+            background: rgba(0, 0, 0, 0.45);
+            border-radius: 12px;
+            margin-top: 40px;
+            box-shadow: 0 0 20px #000;
+            backdrop-filter: blur(4px);
+        }
+
+        h2 {
+            color: #1a83ff;
+            text-shadow: 0 0 10px #1a83ffAA;
+        }
+
+        /* ===== PLAYER GRID ===== */
+        .player-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px;
+        }
+
+        .player-card {
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            height: 260px;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            background-size: cover;
+            background-position: center;
+            border: 2px solid transparent;
+            transition: 0.3s;
+            box-shadow: 0 0 15px #000;
+        }
+
+        .player-card:hover {
+            transform: scale(1.05);
+            border-color: #1a83ff;
+            box-shadow: 0 0 25px #1a83ff88;
+        }
+
+        .player-card h3 {
+            margin: 0;
+            font-size: 24px;
+            text-shadow: 0 0 10px black;
+        }
+
+        .player-card p {
+            color: #ff3d3d;
+            text-shadow: 0 0 5px black;
+        }
+
+        /* ===== ACHIEVEMENTS ===== */
+        #achievements ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        #achievements ul li {
+            background: #111117;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-left: 5px solid #1a83ff;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            margin-top: 40px;
+            color: #777;
+            border-top: 2px solid #1a83ff;
+            box-shadow: 0 0 25px #1a83ff44;
+            backdrop-filter: blur(3px);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The MongolZ — CS2 Team</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#players">Players</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Welcome to The MongolZ Fan Page</h2>
+        <p>The Rising Power of Asian Counter-Strike</p>
+    </section>
+
+    <section id="about">
+        <h2>About The MongolZ</h2>
+        <p>
+            The MongolZ is a professional Counter-Strike 2 team from Mongolia. 
+            Known for their aggressive playstyle, mechanical skill, and rapid rise on the global stage,
+            they have become one of Asia’s strongest CS teams. 
+        </p>
+    </section>
+
+    <section id="players">
+        <h2>Current Roster</h2>
+
+        <div class="player-grid">
+
+            <div class="player-card" style="background-image:url('https://esports-transfers.s3.amazonaws.com/media/images/qwBPf7iNGeYuJmohfcnXW.original.png')">
+                <h3>Techno4k</h3>
+                <p>ENTRY / RIFLER</p>
+            </div>
+
+            <div class="player-card" style="background-image:url('https://tse2.mm.bing.net/th/id/OIP.baEHlBds5pjdJqy76sVlFgAAAA?cb=ucfimg2&pid=ImgDet&ucfimg=1&w=153&h=153&c=7&o=7&rm=3')">
+                <h3>910</h3>
+                <p>AWPER</p>
+            </div>
+
+            <div class="player-card" style="background-image:url('https://tse3.mm.bing.net/th/id/OIP.HFbbdxpoMhxwsaUrWPtRRgAAAA?cb=ucfimg2&pid=ImgDet&ucfimg=1&w=199&h=199&c=7&o=7&rm=3')">
+                <h3>Blitz</h3>
+                <p>IGL / RIFLER</p>
+            </div>
+
+            <div class="player-card" style="background-image:url('https://tse4.mm.bing.net/th/id/OIP.z1GRfurMI0LpyWsvd1R5WgHaE7?cb=ucfimg2&pid=ImgDet&ucfimg=1&w=199&h=132&c=7&o=7&rm=3')">
+                <h3>senzu</h3>
+                <p>rifler</p>
+            </div>
+
+            <div class="player-card" style="background-image:url('https://th.bing.com/th/id/OIP.pQrDef_xuV2kQ_GNEu8BjwAAAA?w=162&h=180&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1')">
+                <h3>mzinho</h3>
+                <p>Rifler</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="achievements">
+        <h2>Recent Achievements</h2>
+        <ul>
+            <li>🏆 First place — Asian Championship Event</li>
+            <li>🏅 Qualifier spot in Major tournament</li>
+            <li>✨ Wins vs Tier-1 teams at LAN events</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact & Socials</h2>
+        <p>Email: <a href="mailto:info@mongolzteam.com">info@mongolzteam.com</a></p>
+        <p>Twitter: <a href="#" target="_blank">@TheMongolZ</a></p>
+        <p>YouTube: <a href="#" target="_blank">The MongolZ Official</a></p>
+    </section>
+
+</body>
+</html>
